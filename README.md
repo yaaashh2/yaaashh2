@@ -20,7 +20,7 @@ Full-Stack & AI/Python Developer building production web apps, real-time backend
 | **[Rail-Sync AI](https://github.com/yaaashh2/Rail-Sync-AI)** | Railway maintenance work-order prioritization engine and interactive weekly block scheduling map | `Python` `FastAPI` `React` `Vite` `Leaflet` |
 | **[Moonriders Motorsports](https://github.com/yaaashh2/Moonriders)** | Interactive 3D motorsports web showcase with a procedural Three.js ATV model and smooth scroll choreography | `Next.js` `React 19` `Three.js` `Framer Motion` `Lenis` |
 | **[Terminal Tower Defense](https://github.com/yaaashh2/Terminal-Tower-Defense)** | Weighted-grid CLI simulation game implementing graph pathfinding, a custom min-heap, and unit tests | `Python` `Algorithms` `Graph Search` `Min-Heap` |
-| **[Face Recognition Attendance](https://github.com/yaaashh2/FACE-RECOGNITION-ATTENDANCE)** | Student management and webcam-based attendance web app powered by OpenCV LBPH recognition | `Python` `Flask` `OpenCV` `MySQL` |
+| **[Face Recognition Attendance](https://github.com/yaaashh2/face-recognition-attendance)** | Student management and webcam-based attendance web app powered by OpenCV LBPH recognition | `Python` `Flask` `OpenCV` `MySQL` |
 
 ---
 
