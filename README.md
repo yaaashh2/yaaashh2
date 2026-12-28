@@ -8,7 +8,6 @@ Full-Stack & AI/Python Developer building production web apps, real-time backend
 - ⚡ Open to **software engineering internships & full-stack roles**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yash-chauhan-1a2a043bb)
-![Profile Views](https://komarev.com/ghpvc/?username=yaaashh2&color=0e75b6&style=for-the-badge)
 
 ---
 
@@ -41,8 +40,8 @@ Full-Stack & AI/Python Developer building production web apps, real-time backend
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=yaaashh2&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&hide_rank=true" alt="Yash's GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=yaaashh2&theme=tokyonight&hide_border=false&layout=compact&count_private=true" alt="Most Used Languages" height="165" />
+  <img src="https://github-readme-stats.shion.dev/api?username=yaaashh2&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&hide_rank=true" alt="Yash's GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=yaaashh2&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Most Used Languages" height="165" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=yaaashh2&theme=tokyonight&hide_border=false" alt="GitHub Streak" />
