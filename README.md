@@ -2,16 +2,16 @@
 
 Full-Stack & AI/Python Developer building production web apps, real-time backends, and applied ML/algorithmic tools.
 
-- 🔭 Currently building full-stack web apps and AI/Python tools (**Next.js, TypeScript, FastAPI, MongoDB**)
-- 🌱 Sharpening backend architecture, computer vision, and automated testing (**Jest, Playwright**)
-- 💬 Ask me about **React, Next.js, TypeScript, Node.js, Python, FastAPI, or Flask**
-- ⚡ Open to **software engineering internships & full-stack roles**
+-  Currently building full-stack web apps and AI/Python tools (**Next.js, TypeScript, FastAPI, MongoDB**)
+-  Sharpening backend architecture, computer vision, and automated testing (**Jest, Playwright**)
+-  Ask me about **React, Next.js, TypeScript, Node.js, Python, FastAPI, or Flask**
+-  Open to **software engineering internships & full-stack roles**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yash-chauhan-1a2a043bb)
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 | Project | Highlights | Stack |
 | :--- | :--- | :--- |
@@ -24,7 +24,7 @@ Full-Stack & AI/Python Developer building production web apps, real-time backend
 
 ---
 
-## 💻 Tech Stack
+## Tech Stack
 
 **Languages**  
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
@@ -37,7 +37,7 @@ Full-Stack & AI/Python Developer building production web apps, real-time backend
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.shion.dev/api?username=yaaashh2&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&hide_rank=true" alt="Yash's GitHub Stats" height="165" />
